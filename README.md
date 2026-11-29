@@ -1,4 +1,4 @@
-# 🖥️ Windows Easy Manager (`v15.2.6`)
+# 🖥️ Windows Easy Manager 
 
 A centralized Windows desktop utility to manage custom system tools, scripts, shortcuts, and desktop icon layouts from one clean interface.
 
